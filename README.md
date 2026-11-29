@@ -11,21 +11,58 @@
 
 > **Game controls:** WASD / arrow keys to move · E to interact or drive · P to open the phone. Touch controls included. If the game has not been published yet, the source is in [docs/](docs/) (GitHub Pages: main / docs).
 
-### Mission select
+---
 
-| Mission | Objective | |
-| :--- | :--- | :--- |
-| **01 — VivaVault** | Recover scattered viva resources | [Live project](https://vivavault.vercel.app/) |
-| **02 — ShipSafe** | Audit code before release | [Source](https://github.com/DataSage-Parth/Shipsafe) |
-| **03 — TrailSync** | Deliver the trekking manifest | [Source](https://github.com/DataSage-Parth/TrailSync) |
-| **04 — Datapocalypse** | Bring the radio station online | [Channel](https://www.youtube.com/@Datapocalypse-01) |
+<div align="center">
 
-### Player dossier
+<img width="100%" src="https://raw.githubusercontent.com/DataSage-Parth/DataSage-Parth/main/assets/profile-terminal.svg" alt="Terminal: Parth Sharma, Data Science student, full stack developer, aspiring AI/ML engineer, YouTuber at Datapocalypse. Stack, git log and current focus."/>
 
-Parth Sharma — IIT Madras BS Data Science student. I build full-stack applications, explore AI and data, and share what I learn through Datapocalypse.
+<br/><br/>
 
-**Loadout:** Python · JavaScript/TypeScript · SQL · Flask · Vue · Next.js · Redis · PostgreSQL · Git
+<a href="https://www.youtube.com/@Datapocalypse-01">
+  <img src="https://img.shields.io/badge/YouTube-Datapocalypse-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>&nbsp;
+<a href="https://www.linkedin.com/in/parth-sharma-ds1605/">
+  <img src="https://img.shields.io/badge/LinkedIn-Parth%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>&nbsp;
+<a href="https://vivavault.vercel.app/">
+  <img src="https://img.shields.io/badge/VivaVault-Live%20Project-6e40c9?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>&nbsp;
+<a href="mailto:parthsharma6182@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-[LinkedIn](https://www.linkedin.com/in/parth-sharma-ds1605/) · [YouTube](https://www.youtube.com/@Datapocalypse-01) · [Email](mailto:parthsharma6182@gmail.com) · [All repositories](https://github.com/DataSage-Parth?tab=repositories)
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DataSage-Parth/DataSage-Parth/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DataSage-Parth/DataSage-Parth/output/github-snake.svg"/>
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/DataSage-Parth/DataSage-Parth/output/github-snake-dark.svg"/>
+</picture>
+
+</div>
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=DataSage-Parth&theme=github-dark-blue&hide_border=true&background=0d1117&ring=6e40c9&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=8b949e&dates=8b949e&stroke=21262d" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DataSage-Parth&theme=github_dark" alt="Stats"/>
+&nbsp;
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DataSage-Parth&theme=github_dark" alt="Top Languages"/>
+
+</div>
 
 <sub>Independent game-inspired developer portfolio. No affiliation with Rockstar Games. Game progress is stored locally.</sub>
