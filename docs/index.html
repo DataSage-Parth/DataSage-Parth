@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#150d20"><title>Grand Theft Code — DataSage City</title><link rel="stylesheet" href="city.css"></head><body>
+<main id="game" aria-label="DataSage City game">
+<canvas id="world" aria-label="Isometric city game world"></canvas>
+<header class="hud"><div class="brand"><small>DATASAGE PRESENTS</small><b>grand theft <i>code</i></b><span>VICE CITY / DEVELOPER EDITION</span></div><div class="money"><small>REPUTATION</small><strong id="rep">000 RP</strong><div id="stars">☆☆☆☆☆</div></div></header>
+<section class="objective"><small>STORY PROGRESS <span id="count">0 / 4</span></small><div class="track"><i id="progress"></i></div><h2 id="objective">Welcome to the city</h2><p id="hint">Find a mission marker to get started.</p></section>
+<div id="district">OCEAN DRIVE</div>
+<div class="radar"><canvas id="map" width="184" height="146" aria-label="Mini map"></canvas><div><span id="mode">ON FOOT</span><button id="phoneToggle" aria-label="Open phone">P • PHONE</button></div></div>
+<div class="interact" id="prompt" hidden><kbd>E</kbd><span id="promptText">Interact</span></div>
+<div class="controls"><span><kbd>W A S D</kbd> MOVE</span><span><kbd>E</kbd> INTERACT / DRIVE</span><span><kbd>P</kbd> PHONE</span></div>
+<div class="touch"><div class="dpad"><button data-key="w">↑</button><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button></div><button id="touchE">E</button><button id="touchP">P</button></div>
+<section class="phone" id="phone" hidden aria-label="In-game phone"><div class="notch"></div><div class="phonehead"><strong>iFruit</strong><button id="closePhone" aria-label="Close phone">×</button></div><div id="phoneScreen"></div><div class="homebar"></div></section>
+<div id="toast" role="status"></div>
+<section id="dialog" class="overlay" hidden><div class="dialog"><small id="dialogTag">MISSION BRIEFING</small><h1 id="dialogTitle"></h1><p id="dialogText"></p><div id="dialogActions"></div></div></section>
+<section id="intro" class="overlay intro"><div class="introcard"><div class="introbrand">grand<br>theft<br>code <i>VI</i></div><p class="eyebrow">DATASAGE CITY • STORY MODE</p><h1>You're not here to read a résumé.</h1><p>Explore the city. Meet the projects. Complete four missions and unlock the developer dossier.</p><div class="choice"><button data-character="jason"><b>JASON</b><small>Blue jacket</small></button><button data-character="lucia"><b>LUCIA</b><small>Pink jacket</small></button></div><p class="tiny">Choose your character to enter • Keyboard or touch • Progress saved locally</p></div></section>
+</main><script src="city.js" defer></script></body></html>
